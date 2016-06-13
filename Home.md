@@ -1,4 +1,4 @@
-# Welcome to the dataloader wiki!
+# Welcome to the DataLoader Wiki!
 
 ### Topics
  * Examples
