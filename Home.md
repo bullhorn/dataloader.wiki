@@ -1,9 +1,9 @@
 # Welcome to the DataLoader Wiki!
 
 ### Topics
- * Examples
- * FAQs
- * Referencing External IDs
- * Batching
- * Mass Updates
- * Custom Objects
+ * [Examples](#Examples)
+ * [FAQs](#FAQs)
+ * [Referencing External IDs](#Referencing External IDs)
+ * [Batching](#Batching)
+ * [Mass Updates](#Mass Updates)
+ * [Custom Objects](#Custom Objects)
