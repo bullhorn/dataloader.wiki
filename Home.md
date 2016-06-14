@@ -1,6 +1,6 @@
-# Welcome to the DataLoader Wiki!
+![DataLoader Logo](https://raw.githubusercontent.com/bullhorn/dataloader/master/dataloader.png)
 
-### Topics
+### Wiki Topics:
  * [Supported Entities](/bullhorn/dataloader/wiki/Supported-Entities)
  * [Examples](/bullhorn/dataloader/wiki/Examples)
  * [FAQs](/bullhorn/dataloader/wiki/FAQs)
