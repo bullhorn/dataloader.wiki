@@ -13,3 +13,14 @@
 
 #####Q: How do I upload custom objects?
 > A: Custom Objects are supported via REST as one-to-many relationships on the Entity that they are configured for. The full documentation is available [here](http://developer.bullhorn.com/articles/customobjects)
+
+#####Q: Can I create new records (Mass Insert) and update existing records (Mass Update) with the same CSV file?
+> A: Yes, but not when using the ID column. The ID column can only be used for updating existing records in Bullhorn, not for Inserting new records. The ID field is special, in that it is an internally generated identifier used within Bullhorn, which means you can't set or modify it. If you include an ID column in your CSV file, you must reference an existing ID in the system or it will fail. A blank ID cell will default to zero, and that check will fail in the system. Entering an ID that does not exist in the system (beyond the current existing IDs) will also fail. 
+
+#####Q: What if I don't specify an ExistsField that matches a column in my CSV file?
+> A: DataLoader will default to a column named `name` if it exists for the given entity.
+
+
+
+
+
