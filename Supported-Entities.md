@@ -16,6 +16,20 @@ These entities are typically referenced by the High-Level Entities
 #### Reference-Only
 These supporting entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line.
 * BusinessSector
+* Category
+* CorporationDepartment
+* CorporateUser
+* Country
+* CustomAction
+* JobBoardPost
+* JobSubmissionHistory
+* LeadHistory
+* OpportunityHistory
+* PlacementChangeRequest
+* Skill
+* Specialty
+* State
+* TimeUnit
 
 #### Reference and Modify
 These supporting entities can not only be referenced from other entities, but can themselves be added/updated using DataLoader.
@@ -25,27 +39,13 @@ These supporting entities can not only be referenced from other entities, but ca
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
-* Category
 * Certification
-* CorporationDepartment
-* CorporateUser
-* Country
-* CustomAction
 * HousingComplex
-* JobBoardPost
 * JobSubmission
-* JobSubmissionHistory
-* LeadHistory
 * Note
 * NoteEntity
-* OpportunityHistory
-* PlacementChangeRequest
 * PlacementCommission
 * Sendout
-* Skill
-* Specialty
-* State
 * Task
 * Tearsheet
 * TearsheetRecipient
-* TimeUnit
