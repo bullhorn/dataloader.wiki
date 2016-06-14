@@ -1,6 +1,7 @@
-Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/files/BullhornRESTAPI_0.pdf) lists all possible entities that may be accessed via REST.  These break down into the following categories:
+Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/files/BullhornRESTAPI_0.pdf) lists all possible entities that may be accessed via REST.  Note that these entities may not all be turned on in your Bullhorn configuration. They break down into the following categories:
 
 ## High-Level Entities
+These entities are at the top most level in the application, and each have their own list and search results.
 * Candidate
 * ClientContact (a.k.a. Contact)
 * ClientCorporation (a.k.a. Company)
@@ -9,7 +10,8 @@ Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/
 * Opportunity
 * Placement
 
-## Supporting Entities (Referenced from High-Level Entities)
+## Supporting Entities
+These entities are typically referenced by High-Level Entities
 * Appointment
 * AppointmentAttendee
 * BusinessSector
