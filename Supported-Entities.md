@@ -4,7 +4,7 @@ Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/
 * Candidate
 * ClientContact (a.k.a. Company)
 * ClientCorporation (a.k.a. Company)
-* JobOrder (a.k.a. Job)
+* JobOrder (a.k.a. Job, JobPosting)
 * Lead
 * Opportunity
 * Placement
