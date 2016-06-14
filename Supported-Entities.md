@@ -9,7 +9,7 @@ Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/
 * Opportunity
 * Placement
 
-## Supporting Entities
+## Supporting Entities (Referenced from High-Level Entities)
 * Appointment
 * AppointmentAttendee
 * BusinessSector
