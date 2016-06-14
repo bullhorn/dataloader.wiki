@@ -13,8 +13,12 @@ These entities are at the top most level in the application, and each have their
 ## Supporting Entities
 These entities are typically referenced by High-Level Entities
 
-#### Read-Write Entities
-These entities can not only be referenced from other entities, but can themselves be added/updated using DataLoader.
+#### Reference-Only
+These supporting entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line.
+* BusinessSector
+
+#### Reference and Modify
+These supporting entities can not only be referenced from other entities, but can themselves be added/updated using DataLoader.
 * Appointment
 * AppointmentAttendee
 * CandidateCertification
@@ -45,7 +49,3 @@ These entities can not only be referenced from other entities, but can themselve
 * Tearsheet
 * TearsheetRecipient
 * TimeUnit
-
-#### Read-Only
-These entities can be referenced from other entities, but they cannot be created or modified directly using REST.
-* BusinessSector
