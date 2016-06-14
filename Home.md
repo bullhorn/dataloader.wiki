@@ -1,7 +1,7 @@
 # Welcome to the DataLoader Wiki!
 
 ### Topics
- * [Supported Entities](/bullhorn/dataloader/wiki/Entities)
+ * [Supported Entities](/bullhorn/dataloader/wiki/SupportedEntities)
  * [Examples](/bullhorn/dataloader/wiki/Examples)
  * [FAQs](/bullhorn/dataloader/wiki/FAQs)
  * [Batching](/bullhorn/dataloader/wiki/Batching)
