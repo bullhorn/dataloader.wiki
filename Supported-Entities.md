@@ -11,7 +11,7 @@ These entities are at the top most level in the application, and each have their
 * Placement
 
 ## Supporting Entities
-These entities are typically referenced by High-Level Entities
+These entities are typically referenced by the High-Level Entities
 
 #### Reference-Only
 These supporting entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line.
