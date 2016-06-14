@@ -10,4 +10,4 @@
 4. Make sure the CSV file you use includes the externalSystemID column
 
 #####Q: How do I upload custom objects?
-> A: 
+> A: Custom Objects are supported via REST as one-to-many relationships on the Entity that they are configured for. The full documentation is available [here](http://developer.bullhorn.com/articles/customobjects)
