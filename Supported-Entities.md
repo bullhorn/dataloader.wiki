@@ -14,7 +14,6 @@ These entities are at the top most level in the application, and each have their
 These entities are typically referenced by High-Level Entities
 * Appointment
 * AppointmentAttendee
-* BusinessSector
 * CandidateCertification
 * CandidateEducation
 * CandidateReference
@@ -43,3 +42,7 @@ These entities are typically referenced by High-Level Entities
 * Tearsheet
 * TearsheetRecipient
 * TimeUnit
+
+### Read-Only
+These entities can be referenced from other entities, but they cannot be created or modified directly using REST.
+* BusinessSector
