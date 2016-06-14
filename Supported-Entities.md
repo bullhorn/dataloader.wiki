@@ -3,5 +3,14 @@ Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/
 * Appointment
 * AppointmentAttendee
 * BusinessSector
-* Candidate
-*CandidateCertification
+* **Candidate**
+* CandidateCertification
+* CandidateEducation
+* CandidateReference
+* CandidateWorkHistory
+* Category
+* Certification
+* ClientContact
+* ClientCorporation
+* CorporationDepartment
+* 
