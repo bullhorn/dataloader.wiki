@@ -2,7 +2,7 @@ Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/
 
 ## High-Level Entities
 * Candidate
-* ClientContact (a.k.a. Company)
+* ClientContact (a.k.a. Contact)
 * ClientCorporation (a.k.a. Company)
 * JobOrder (a.k.a. Job, JobPosting)
 * Lead
