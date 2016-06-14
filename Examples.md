@@ -4,35 +4,35 @@ Example files are provided for the High-Level entities in the examples folder. F
 
 ####Candidate
 ```
-java -jar target/dataloader.jar Candidate /examples/Candidates.csv
+java -jar target/dataloader-{version}.jar Candidate /examples/Candidates.csv
 ```
 
 ####ClientContact (a.k.a. Contact)
 ```
-java -jar target/dataloader.jar ClientContact /examples/ClientContact.csv
+java -jar target/dataloader-{version}.jar ClientContact /examples/ClientContact.csv
 ```
 
 ####ClientCorporation (a.k.a. Company)
 ```
-java -jar target/dataloader.jar ClientCorporation /examples/ClientCorporation.csv
+java -jar target/dataloader-{version}.jar ClientCorporation /examples/ClientCorporation.csv
 ```
 
 ####JobOrder (a.k.a. Job, JobPosting)
 ```
-java -jar target/dataloader.jar JobOrder /examples/JobOrder.csv
+java -jar target/dataloader-{version}.jar JobOrder /examples/JobOrder.csv
 ```
 
 ####Lead
 ```
-java -jar target/dataloader.jar Lead /examples/Lead.csv
+java -jar target/dataloader-{version}.jar Lead /examples/Lead.csv
 ```
 
 ####Opportunity
 ```
-java -jar target/dataloader.jar Opportunity /examples/Opportunity.csv
+java -jar target/dataloader-{version}.jar Opportunity /examples/Opportunity.csv
 ```
 
 ####Placement
 ```
-java -jar target/dataloader.jar Placement /examples/Placement.csv
+java -jar target/dataloader-{version}.jar Placement /examples/Placement.csv
 ```
