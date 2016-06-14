@@ -3,4 +3,4 @@
 ### Topics
  * [Supported Entities](/bullhorn/dataloader/wiki/Supported-Entities)
  * [Examples](/bullhorn/dataloader/wiki/Examples)
- * [FAQs](/bullhorn/dataloader/wiki/FAQs)
+ * [FAQs](/bullhorn/dataloader/wiki/Frequently-Asked-Questions)
