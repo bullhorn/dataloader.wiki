@@ -18,7 +18,7 @@
 > A: Yes, but not when using the ID column. The ID column can only be used for updating existing records in Bullhorn, not for Inserting new records. The ID field is special, in that it is an internally generated identifier used within Bullhorn, which means you can't set or modify it. If you include an ID column in your CSV file, you must reference an existing ID in the system or it will fail. A blank ID cell will default to zero, and that check will fail in the system. Entering an ID that does not exist in the system (beyond the current existing IDs) will also fail. 
 
 #####Q: What do I do with the firstName, lastName, and name fields?
-> A: When editing a person entity using the Bullhorn, changing the first or last name will automatically set the name field to be the concatenation of both the first and last. When interfacing with REST, the name field needs to be populated in the spreadsheet. For instance, if you set `firstName` to `John` and `lastName` to `Smith` in the CSV file, you must also set `name` to `John Smith`.
+> A: When editing a person entity using the Bullhorn, changing the first or last name will automatically set the name field to be the concatenation of the first and last with a space between. When interfacing with REST, the name field needs to be populated in the spreadsheet. For instance, if you set `firstName` to `John` and `lastName` to `Smith` in the CSV file, you must also set `name` to `John Smith`.
 
 #####Q: What if I don't specify an ExistsField that matches a column in my CSV file?
 > A: DataLoader will default to a column named `name` if it exists for the given entity.
