@@ -2,35 +2,35 @@ Example files are provided for the High-Level entities in the `examples` folder.
 
 ####Candidate
 ```
-java -jar target/dataloader-{version}.jar Candidate /examples/Candidate.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar Candidate /examples/Candidate.csv
 ```
 
 ####ClientContact (a.k.a. Contact)
 ```
-java -jar target/dataloader-{version}.jar ClientContact /examples/ClientContact.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar ClientContact /examples/ClientContact.csv
 ```
 
 ####ClientCorporation (a.k.a. Company)
 ```
-java -jar target/dataloader-{version}.jar ClientCorporation /examples/ClientCorporation.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar ClientCorporation /examples/ClientCorporation.csv
 ```
 
 ####JobOrder (a.k.a. Job, JobPosting)
 ```
-java -jar target/dataloader-{version}.jar JobOrder /examples/JobOrder.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar JobOrder /examples/JobOrder.csv
 ```
 
 ####Lead
 ```
-java -jar target/dataloader-{version}.jar Lead /examples/Lead.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar Lead /examples/Lead.csv
 ```
 
 ####Opportunity
 ```
-java -jar target/dataloader-{version}.jar Opportunity /examples/Opportunity.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar Opportunity /examples/Opportunity.csv
 ```
 
 ####Placement
 ```
-java -jar target/dataloader-{version}.jar Placement /examples/Placement.csv
+java -Dpropertyfile=dataloader.properties -jar target/dataloader-{version}.jar Placement /examples/Placement.csv
 ```
