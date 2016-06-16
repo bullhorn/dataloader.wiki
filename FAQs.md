@@ -1,5 +1,5 @@
 #####Q: How do I reference Supporting Entities such as skills, categories, business sectors, etc. that do not currently exist in the system?
-> A: They must be created first before they are referenced. They are not able to be inserted/updated via REST. These values must be populated via Bullhorn Admin. Please contact your internal IT focal or Bullhorn support specialist in order to ensure your supporting entities contain the correct values.
+> A: They must be created first before they are referenced. They are not able to be inserted/updated via REST. These values must be populated via Bullhorn Admin. Attempting to reference read-only supporting entities that do not exist will result in those items not being added. Please contact your internal IT focal or Bullhorn support specialist in order to ensure your supporting entities contain the correct values. 
 
 #####Q: How do I reference external IDs?
 > A: An External ID, such as the ID for a record coming from a third party application is helpful to have as a primary key when uploading. If multiple rounds of uploading are performed, this ID can be used as the ExistField in order to ensure that data is uploaded from a third party database properly, and there are no multiple records created. To accomplish this, you can utilize a custom field on an entity.  
