@@ -2,7 +2,7 @@ Example files are provided for the High-Level entities in the `examples` folder.
 
 ####Candidate
 ```
-java -jar target/dataloader-{version}.jar Candidate /examples/Candidates.csv
+java -jar target/dataloader-{version}.jar Candidate /examples/Candidate.csv
 ```
 
 ####ClientContact (a.k.a. Contact)
