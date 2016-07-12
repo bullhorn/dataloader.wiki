@@ -13,24 +13,6 @@ These entities are at the top most level in the application, and each have their
 ## Supporting Entities
 These entities are typically referenced by the High-Level Entities
 
-#### Reference-Only
-These supporting entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line, and they must exist in the system before being referenced from another entity record.
-* BusinessSector
-* Category
-* CorporationDepartment
-* CorporateUser
-* Country
-* CustomAction
-* JobBoardPost
-* JobSubmissionHistory
-* LeadHistory
-* OpportunityHistory
-* PlacementChangeRequest
-* Skill
-* Specialty
-* State
-* TimeUnit
-
 #### Reference and Modify
 These supporting entities can be referenced from other entities, and can themselves be added/updated using DataLoader. If they are referenced from other entity records and do not exist (using the `<EntityName>ExistField`), they will be created first, then referenced.
 * Appointment
@@ -49,3 +31,21 @@ These supporting entities can be referenced from other entities, and can themsel
 * Task
 * Tearsheet
 * TearsheetRecipient
+
+#### Reference-Only
+These supporting entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line, and they must exist in the system before being referenced from another entity record.
+* BusinessSector
+* Category
+* CorporationDepartment
+* CorporateUser
+* Country
+* CustomAction
+* JobBoardPost
+* JobSubmissionHistory
+* LeadHistory
+* OpportunityHistory
+* PlacementChangeRequest
+* Skill
+* Specialty
+* State
+* TimeUnit
