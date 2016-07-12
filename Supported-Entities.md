@@ -20,6 +20,7 @@ These supporting entities can be referenced from other entities, and can themsel
 * CandidateCertification
 * CandidateEducation
 * CandidateReference
+* CandidateSource
 * CandidateWorkHistory
 * Certification
 * HousingComplex
