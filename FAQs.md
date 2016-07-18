@@ -25,3 +25,10 @@
 
 #####Q: What if I don't specify an ExistsField that matches a column in my CSV file?
 > A: DataLoader will default to a column named `name` if it exists for the given entity.
+
+#####Q: On a Mac, `> dataloader` on the command line results in: `-bash: dataloader: command not found`?
+> A: The terminal needs to know to look in the current directory for the dataloader script. Use `> ./dataloader` or add the following to your `.bash_profile` file: 
+```
+# Add the current directory to the path to allow executing scripts without the './'
+export PATH=$PATH:.
+```
