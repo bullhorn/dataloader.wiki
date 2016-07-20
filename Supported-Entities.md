@@ -52,7 +52,7 @@ These supporting entities can be referenced from other entities, but they cannot
 * TimeUnit
 
 ## Deletable Entities
-Entities in Bullhorn can be either hard deleted (removed from the database completely) or soft deleted (the `isDeleted` field is set to false). The delete command is the same in DataLoader for all entities. All other entities not in one of these lists is not deletable via REST, and will return an error when attempting to delete in DataLoader.
+Entities in Bullhorn can be either hard deleted (removed from the database completely) or soft deleted (the `isDeleted` field is set to `true`). The delete command is the same in DataLoader for all entities. All other entities not in one of these lists is not deletable via REST, and will return an error when attempting to delete in DataLoader.
 
 ### Hard Deletable Entities
 * AppointmentAttendee
