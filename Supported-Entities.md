@@ -11,7 +11,7 @@ These entities are at the top most level in the application, and each have their
 * Placement
 
 ## Supporting Entities
-These entities are typically referenced by the High-Level Entities
+These entities reference or are referenced by High-Level Entities. For example, a Candidate record can reference a Skill or Country code, or a Note can reference a Candidate.
 
 #### Reference and Modify
 These supporting entities can be referenced from other entities, and can themselves be added/updated using DataLoader. If they are referenced from other entity records and do not exist (using the `<EntityName>ExistField`), they will be created first, then referenced.
@@ -50,3 +50,32 @@ These supporting entities can be referenced from other entities, but they cannot
 * Specialty
 * State
 * TimeUnit
+
+## Deletable Entities
+Entities in Bullhorn can be either hard deleted (removed from the database completely) or soft deleted (the `isDeleted` field is set to false). The delete command is the same in DataLoader for all entities. All other entities not in one of these lists is not deletable via REST, and will return an error when attempting to delete in DataLoader.
+
+### Hard Deletable Entities
+* AppointmentAttendee
+* CandidateCertification
+* CandidateSource
+* NoteEntity
+* Placement
+* PlacementCommission
+* Sendout
+* TearsheetRecipient
+
+### Soft Deletable Entities
+* Appointment
+* Candidate
+* CandidateEducation
+* CandidateReference
+* CandidateWorkHistory
+* ClientContact
+* HousingComplex
+* JobOrder
+* JobSubmission
+* Lead
+* Note
+* Opportunity
+* Task
+* Tearsheet
