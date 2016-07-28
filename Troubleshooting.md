@@ -1,5 +1,7 @@
 ###Input Errors
 
-###REST Errors
+###Load Errors
+
+###Delete Errors
 
 ###Output Errors
