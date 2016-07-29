@@ -19,7 +19,6 @@ These secondary entities can be referenced from other entities, and can themselv
 * AppointmentAttendee
 * CandidateEducation
 * CandidateReference
-* CandidateSource
 * CandidateWorkHistory
 * Certification
 * HousingComplex
@@ -39,10 +38,7 @@ These secondary entities can be referenced from other entities, but they cannot 
 * CorporationDepartment
 * CorporateUser
 * Country
-* CustomAction
-* JobBoardPost
 * JobSubmissionHistory
-* LeadHistory
 * OpportunityHistory
 * PlacementChangeRequest
 * Skill
