@@ -2,35 +2,35 @@ Example files are provided for the High-Level entities in the `examples` folder.
 
 ####Candidate
 ```
-dataloader Candidate examples/Candidate.csv
+dataloader load examples/Candidate.csv
 ```
 
 ####ClientContact (a.k.a. Contact)
 ```
-dataloader ClientContact examples/ClientContact.csv
+dataloader load examples/ClientContact.csv
 ```
 
 ####ClientCorporation (a.k.a. Company)
 ```
-dataloader ClientCorporation examples/ClientCorporation.csv
+dataloader load examples/ClientCorporation.csv
 ```
 
 ####JobOrder (a.k.a. Job, JobPosting)
 ```
-dataloader JobOrder examples/JobOrder.csv
+dataloader load examples/JobOrder.csv
 ```
 
 ####Lead
 ```
-dataloader Lead examples/Lead.csv
+dataloader load examples/Lead.csv
 ```
 
 ####Opportunity
 ```
-dataloader Opportunity examples/Opportunity.csv
+dataloader load examples/Opportunity.csv
 ```
 
 ####Placement
 ```
-dataloader Placement examples/Placement.csv
+dataloader load examples/Placement.csv
 ```
