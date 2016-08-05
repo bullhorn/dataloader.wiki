@@ -24,7 +24,7 @@
 > A: When editing a person entity using the Bullhorn, changing the first or last name will automatically set the name field to be the concatenation of the first and last with a space between. When interfacing with REST, the name field needs to be populated in the spreadsheet. For instance, if you set `firstName` to `John` and `lastName` to `Smith` in the CSV file, you must also set `name` to `John Smith`.
 
 #####Q: What if I don't specify an ExistsField that matches a column in my CSV file?
-> A: DataLoader will default to a column named `name` if it exists for the given entity.
+> A: DataLoader will not load the record and will error. It needs the ExistsField to prevent duplicate data from being added into the CRM.
 
 #####Q: On a Mac, `> dataloader` on the command line results in: `-bash: dataloader: command not found`?
 > A: The terminal needs to know to look in the current directory for the dataloader script. Use `> ./dataloader` or add the following to your `.bash_profile` file: 
