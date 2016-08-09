@@ -49,13 +49,11 @@ Entities in Bullhorn can be either hard deleted (removed from the database compl
 
 ### Hard Deletable Entities
 * AppointmentAttendee
-* CandidateCertification
-* CandidateSource
+* Certification
 * NoteEntity
 * Placement
 * PlacementCommission
 * Sendout
-* TearsheetRecipient
 
 ### Soft Deletable Entities
 * Appointment
