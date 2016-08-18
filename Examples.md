@@ -1,36 +1,3 @@
-Example files are provided for the High-Level entities in the `examples` folder. From within the `dataloader` folder, you can execute these commands to upload example entities. These example CSV files use the default required fields for a new self-signup corporation and may not match your particular Bullhorn configuration. To get a template CSV file that shows all of the current fields that are enabled for your particular Bullhorn configuration, use the `template` command outlined in the README. 
+Example files are provided for all supported entities in the `examples` folder. For the load command, two CSV files are provided for each entity, one in the `load/requiredFields` folder showing which fields are required for uploading and one in the `load/allFields` folder showing all supported fields. These example files are not meant to limit what you can do with DataLoader, only to show one possible use case. These examples use the default fields listed in the default dataloader.properties file (externalID if available, then a customText1 or other meaningful ID field if possible) for referencing associated entities.
 
-####Candidate
-```
-dataloader load examples/Candidate.csv
-```
-
-####ClientContact (a.k.a. Contact)
-```
-dataloader load examples/ClientContact.csv
-```
-
-####ClientCorporation (a.k.a. Company)
-```
-dataloader load examples/ClientCorporation.csv
-```
-
-####JobOrder (a.k.a. Job, JobPosting)
-```
-dataloader load examples/JobOrder.csv
-```
-
-####Lead
-```
-dataloader load examples/Lead.csv
-```
-
-####Opportunity
-```
-dataloader load examples/Opportunity.csv
-```
-
-####Placement
-```
-dataloader load examples/Placement.csv
-```
+Disclaimer: These are only examples and not meant to be uploaded, since they do not represent valid data.
