@@ -3,8 +3,7 @@
 
 >Within the csv file have as many or as few fields populated in order to have a successful load. A list of fields required by the Bullhorn REST API can be found here.
 
-###LoadAttachments
->The loadAttachments command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the csv you are using the relative file path of the file attachment you are uploading and attaching must be specified along with the id of the entity the attachment is to be associated with. An example of this format can be seen in the examples folder.
+###Delete
 
 ###ConvertAttachments
 >The convertAttachments command gives the capability to convert a locally stored file to html. The supported file types that can be converted are: txt, doc/x, opend, odt, rtf, html and pdf. The format of the CSV dataloader will be reading from is identical to the format of the CSV for LoadAttachments.
@@ -15,9 +14,10 @@
 
 >All converted attachments will be pasted into the description field of the entity. Currently, the only supported entities to load converted attachments are Candidates, ClientContacts and ClientCorporations.
 
-###DeleteAttachments
+###LoadAttachments
+>The loadAttachments command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the csv you are using the relative file path of the file attachment you are uploading and attaching must be specified along with the id of the entity the attachment is to be associated with. An example of this format can be seen in the examples folder.
 
-###Delete
+###DeleteAttachments
 
 ###Help
 >When the help command is invoked a list of suggested actions will be returned and the format required for each action.
