@@ -15,7 +15,7 @@
 >All converted attachments will be pasted into the description field of the entity. Currently, the only supported entities to load converted attachments are Candidates, ClientContacts and ClientCorporations.
 
 ###LoadAttachments
->The loadAttachments command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the csv you are using the relative file path of the file attachment you are uploading and attaching must be specified along with the id of the entity the attachment is to be associated with. An example of this format can be seen in the examples folder.
+>The loadAttachments command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the CSV, the `relativeFilePath` column of the file attachment you are uploading and attaching must be specified along with the selector field (for example: `candidate.externalID`) of the parent entity the attachment is to be associated with. Note that since the attachment process is updating parent entity and not inserting a new entity, **the `<Entity>ExistField` in the properties file must be set**. The `<Entity>ExistField` property must match a column in the CSV file. An example of this format can be seen in the `examples/loadAttachments` folder. Before the `CandidateAttachFile.csv` example will work, uncomment the line: `candidateExistField=externalID` in the properties file.
 
 ###DeleteAttachments
 
