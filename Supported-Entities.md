@@ -23,7 +23,6 @@ These secondary entities can be referenced from other entities, and can themselv
 * HousingComplex
 * JobSubmission
 * Note
-* NoteEntity
 * PlacementCommission
 * Sendout
 * Task
