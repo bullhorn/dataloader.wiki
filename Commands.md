@@ -8,11 +8,13 @@ Within the csv file have as many or as few fields populated in order to have a s
 ##ConvertAttachments
 The convertAttachments command gives the capability to convert a locally stored file to html. The supported file types that can be converted are: txt, doc/x, opend, odt, rtf, html and pdf. The format of the CSV dataloader will be reading from is identical to the format of the CSV for LoadAttachments.
 
-When convertAttachments is run, a new folder will be created named convertedAttachments. Within this folder a subfolder will be created which will be named after the entity these converted attachments are to be associated to. Within this entity folder will be the converted attachments. The name of each attachment will be the same as the externalID of the record to which the attachments will be associated, which needs to be associated in the CSV dataloader reads from.
+When convertAttachments is run, a new folder will be created named `convertedAttachments`. Within this folder a subfolder will be created which will be named after the entity these converted attachments are to be associated to, such as `Candidate`. Within this entity folder will be the converted attachments. The name of each attachment will be the same as the externalID of the record to which the attachments will be associated, such as `<ExternalID>.html` which needs to be associated in the CSV dataloader reads from.
 
-This action will need to be followed by the load command. When the load command is run, dataloader will check the convertedAttachments folder that was created and load any converted attachments that match an externalID in the CSV being read from.
+An `isResume` column is required in order for files to be converted. If a row contains the value `1` or `true` in the isResume cell, that row will be converted. If you have more than one file for the same entity with `isResume` set to true, only the last one will be used.
 
-All converted attachments will be pasted into the description field of the entity. Currently, the only supported entities to load converted attachments are Candidates, ClientContacts and ClientCorporations.
+This action will need to be followed by the `load` command. When the `load` command is run, dataloader will check the `convertedAttachments` folder that was created and load any converted attachments that match an externalID in the CSV being read from.
+
+All converted attachments will be pasted into the description field of the entity. Currently, the only supported entities to load converted attachments are: Candidates, ClientContacts and ClientCorporations.
 
 ##LoadAttachments
 The loadAttachments command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the CSV, the `relativeFilePath` column of the file attachment you are uploading and attaching must be specified along with the selector field (for example: `candidate.externalID`) of the entity the attachment is to be associated with. 
