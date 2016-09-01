@@ -3,14 +3,13 @@
 Using the "_template_" command allows a user to generate a template for the entity passed in the command line arguments.
 To generate a template for a particular entity, you will need the name of the [supported entity](/bullhorn/dataloader/wiki/Supported-Entities). 
 
-The generated template file will have the naming scheme of entityExample.csv. This file will be located inside your current directory.
+The generated template file will have the naming scheme of <Entity>Example.csv. This file will be located inside your current directory.
 
 The template file is populated with two rows:
-* The first row contains all fields (headers) that are found within our [REST-SDK](/bullhorn/sdk-rest) for that particular entity. A user can decide which fields/columns are needed and delete fields/columns that are not.
-	* Some fields are association fields. These can be identified by the . in the field, e.g. ```categories.id```. The child field (right side of the .), can be changed to any child for that particular field, e.g. ```categories.name```. 
-   
+* The first row contains all fields (headers) that are found within our [REST-SDK](/bullhorn/sdk-rest) for that particular entity. These columns are not all required, they are only meant as potential columns you could include in your particular CSV input file.
+	* Some fields are association fields. These can be identified by the `.` in the field, for example: ```categories.id```. The associated field (the right side of the `.`) can be changed to any field in that associated type, for example: ```categories.name```. In general, you will want to change associated fields to something other than the default Bullhorn internal ID field.
 
-* The second row contains the data types associated with each field. The row is for reference purposes. You should **replace** these values with the values of the first record.
+* The second row contains the data types associated with each field. This row is for reference purposes only as you construct the CSV input file with your actual data.
 
 ##Load
 Using the "_load_" command you are able to insert new records and update existing records in the Bullhorn CRM. To load a csv file using dataloader you will need to have the name of the [supported entity](/bullhorn/dataloader/wiki/Supported-Entities) you are loading at the beginning of the csv file name (eg Candidate.csv, ClientContactForDataLoader.csv). If the entity name is not specified at the beginning of the file name an unknown entity error will occur. 
