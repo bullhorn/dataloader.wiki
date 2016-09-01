@@ -3,11 +3,11 @@
 Using the "_template_" command allows a user to generate a template for the entity passed in the command line arguments.
 To generate a template for a particular entity, you will need the name of the [supported entity](/bullhorn/dataloader/wiki/Supported-Entities). 
 
-The generated template file will have the naming scheme of <Entity>Example.csv. This file will be located inside your current directory.
+The generated template file will have the naming scheme of `<Entity>Example.csv`. This file will be located inside your current directory.
 
 The template file is populated with two rows:
 * The first row contains all fields (headers) that are found within our [REST-SDK](/bullhorn/sdk-rest) for that particular entity. These columns are not all required, they are only meant as potential columns you could include in your particular CSV input file.
-	* Some fields are association fields. These can be identified by the `.` in the field, for example: ```categories.id```. The associated field (the right side of the `.`) can be changed to any field in that associated type, for example: ```categories.name```. In general, you will want to change associated fields to something other than the default Bullhorn internal ID field.
+	* Some fields are association fields. These can be identified by the "`.`" in the field, for example: ```categories.id```. The associated field (the right side of the "`.`") can be changed to any field in that associated type, for example: ```categories.name```. DataLoader uses this associated field to find the associated record(s) to associate to the entity that is being inserted/updated in each row. In general, you will want to change associated fields to something other than the default Bullhorn internal ID field.
 
 * The second row contains the data types associated with each field. This row is for reference purposes only as you construct the CSV input file with your actual data.
 
