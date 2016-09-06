@@ -1,3 +1,0 @@
-Example files are provided for all supported entities in the `examples` folder. For the load command, two CSV files are provided for each entity, one in the `load/requiredFields` folder showing which fields are required for uploading and one in the `load/allFields` folder showing all supported fields. These example files are not meant to limit what you can do with DataLoader, only to show one possible use case. These examples use the default fields listed in the default dataloader.properties file (externalID if available, then a customText1 or other meaningful ID field if possible) for referencing associated entities.
-
-Disclaimer: These are only examples and not meant to be uploaded, since they do not represent valid data.
