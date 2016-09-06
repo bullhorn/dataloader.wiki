@@ -36,8 +36,6 @@ These secondary entities can be referenced from other entities, but they cannot 
 * CorporationDepartment
 * CorporateUser
 * Country
-* JobSubmissionHistory
-* OpportunityHistory
 * PlacementChangeRequest
 * Skill
 * Specialty
