@@ -28,14 +28,6 @@ These secondary entities can be referenced from other entities, and can themselv
 * Task
 * Tearsheet
 
-## Custom Objects
-These entities must be configured in Bullhorn Admin in order to be available via REST. The names of the Custom Objects follows the pattern: `<EntityName>CustomObjectInstance<#>`. There are ten available Custom Objects for each supported entity. Here are the available entity names:
-* ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance10
-* JobOrderCustomObjectInstance1 ... JobOrderCustomObjectInstance10
-* OpportunityCustomObjectInstance1 ... OpportunityCustomObjectInstance10
-* PersonCustomObjectInstance1 ... OpportunityCustomObjectInstance10
-* PlacementCustomObjectInstance1 ... PlacementCustomObjectInstance10
-
 #### Reference-Only
 These secondary entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line, and they must exist in the system before being referenced from another entity record.
 * BusinessSector
@@ -48,6 +40,14 @@ These secondary entities can be referenced from other entities, but they cannot 
 * Skill
 * Specialty
 * State
+
+## Custom Objects
+These entities must be configured in Bullhorn Admin in order to be available via REST. The names of the Custom Objects follows the pattern: `<EntityName>CustomObjectInstance<#>`. There are ten available Custom Objects for each supported entity. Here are the available entity names:
+* ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance10
+* JobOrderCustomObjectInstance1 ... JobOrderCustomObjectInstance10
+* OpportunityCustomObjectInstance1 ... OpportunityCustomObjectInstance10
+* PersonCustomObjectInstance1 ... OpportunityCustomObjectInstance10
+* PlacementCustomObjectInstance1 ... PlacementCustomObjectInstance10
 
 ## Deletable Entities
 Entities in Bullhorn can be either hard deleted (removed from the database completely) or soft deleted (the `isDeleted` field is set to `true`). The delete command is the same in DataLoader for all entities. All other entities not in one of these lists is not deletable via REST, and will return an error when attempting to delete in DataLoader.
