@@ -1,3 +1,10 @@
+## Before You Start
+
+*  In order to run the tool, you must have the JAR file extracted from the zip file, a .properties file and a CSV file.
+*  Before running the tool, open the command prompt and navigate to the Data Loader project.
+*  All commands need to be prefaced with dataloader 
+
+
 ## Template
 
 Using the "_template_" command allows a user to generate a template for the entity passed in the command line arguments.
@@ -12,13 +19,40 @@ The template file is populated with two rows:
 * The second row contains the data types associated with each field. This row is for reference purposes only as you construct the CSV input file with your actual data.
 
 ##Load
-Using the "_load_" command you are able to insert new records and update existing records in the Bullhorn CRM. To load a csv file using dataloader you will need to have the name of the [supported entity](/bullhorn/dataloader/wiki/Supported-Entities) you are loading at the beginning of the csv file name (eg Candidate.csv, ClientContactForDataLoader.csv). If the entity name is not specified at the beginning of the file name an unknown entity error will occur. 
 
-Within the csv file have as many or as few fields populated in order to have a successful load. A list of fields required by the Bullhorn REST API can be found here.
+*dataloader load path/to/<EntityName>.csv*
+
+For example:
+dataloader load C:/Projects/dataloader/data/JobSubmission.csv
+
+*dataloader load path/to/directory*
+
+For example:
+dataloader load C:/Projects/dataloader/data
+
+Using the "_load_" command you are able to insert new records and update existing records in the Bullhorn CRM. To load a csv file using DataLoader you will need to have the name of the supported entity you are loading at the beginning of the csv file name (eg Candidate.csv, ClientContactForDataLoader.csv). If the entity name is not specified at the beginning of the file name an unknown entity error will occur.
 
 ##Delete
 
+*dataloader delete path/to/<EntityName>.csv*
+
+For example:
+dataloader delete C:/Projects/dataloader/data
+
+*dataloader delete path/to/directory*
+
+For example:
+dataloader delete C:/Projects/dataloader/data/JobSubmission.csv
+
+The command is used to delete records from Bullhorn based on a file or directory with files.
+The records can be deleted either by specifying an external ID or the Bullhorn-assigned ID. See Load Insert vs Update above for more information on specifying the external ID or the Bullhorn-assigned ID.
+
 ##ConvertAttachments
+
+*dataloader convertAttachments path/to/<EntityName>.csv*
+
+For example:
+dataloader convertAttachments C:/Projects/DataLoader/Candidate.csv
 
 The "_convertAttachments_" command gives the capability to convert a locally stored file to html. The supported file types that can be converted are: txt, doc/x, opend, odt, rtf, html and pdf. The format of the CSV dataloader will be reading from is identical to the format of the CSV for LoadAttachments.
 
@@ -32,13 +66,24 @@ All converted attachments will be pasted into the description field of the entit
 
 ##LoadAttachments
 
+*dataloader loadAttachments path/to/<EntityName>.csv*
+
+For example:
+dataloader loadAttachments C:/Projects/DataLoader/Candidate.csv
+
 The "_loadAttachments_" command allows you the ability to load a file stored locally to an existing record in the Bullhorn CRM. Within the CSV, the `relativeFilePath` column of the file attachment you are uploading and attaching must be specified along with the selector field (for example: `candidate.externalID`) of the entity the attachment is to be associated with. 
 
 Since the attachment process is updating an existing entity and not inserting a new entity, **the `<Entity>ExistField` in the properties file must be set**. The `<Entity>ExistField` property must match the selector column in the CSV file. An example of this format can be seen in the `examples/loadAttachments` folder. Before the `CandidateAttachFile.csv` example will work (which has the first column: `candidate.externalID`), you must uncomment the line: `candidateExistField=externalID` in the properties file.
 
 ##DeleteAttachments
 
+*dataloader deleteAttachments path/to/<EntityName>.csv*
+
+For example:
+dataloader deleteAttachments C:/Projects/DataLoader/Candidate.csv
+
+The "_deleteAttachments_" command provides the ability to delete a file stored to an existing record in the Bullhorn ATS/CRM system. 
+
 ##Help
 
 When the help command is invoked a list of suggested actions will be returned and the format required for each action.
-
