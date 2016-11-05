@@ -16,7 +16,8 @@
     "url": "https://github.com/bullhorn/dataloader.wiki/issues"
   },
   "homepage": "https://github.com/bullhorn/dataloader.wiki#readme",
-  "devDependencies": {
-    "markdown-pdf": "*"
+  "dependencies": {
+    "archiver": "^1.2.0",
+    "markdown-pdf": "^7.0.0"
   }
 }
