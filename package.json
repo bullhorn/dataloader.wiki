@@ -1,0 +1,22 @@
+{
+  "name": "dataloader.wiki",
+  "version": "1.0.0",
+  "description": "Wiki for DataLoader. Do this: ['npm install', 'npm start']",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bullhorn/dataloader.wiki.git"
+  },
+  "author": "",
+  "license": "AGPL-3.0",
+  "bugs": {
+    "url": "https://github.com/bullhorn/dataloader.wiki/issues"
+  },
+  "homepage": "https://github.com/bullhorn/dataloader.wiki#readme",
+  "devDependencies": {
+    "markdown-pdf": "*"
+  }
+}
