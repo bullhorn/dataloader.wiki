@@ -1,5 +1,5 @@
-#### Q: How do I set the `address.countryID` field?
-> A: To set the `countryID` field in DataLoader, use the full name of the country. DataLoader will handle converting from the country name to the CRM internal `countryID`. To see the full list of acceptable values for the country name, use the rest call: `<RESTURL>/options/Country?count=300`.
+#### Q: How do I set the `address.countryName` field?
+> A: To set the `address.countryName` field in DataLoader, use the full name of the country. DataLoader will handle converting from the country name to the CRM internal `countryID`. To see the full list of acceptable values for the country name, use the rest call: `<RESTURL>/options/Country?count=300`.
 
 #### Q: How do I reference Lookup-only Entities such as Skill, Category, BusinessSector, etc. that do not currently exist in the CRM?
 > A: [Reference only supporting entities](https://github.com/bullhorn/dataloader/wiki/Supported-Entities#reference-only) MUST exist in the system before they can be referenced. They are read-only via REST and are not able to be inserted/updated by DataLoader. These values must be populated via Bullhorn Admin.
