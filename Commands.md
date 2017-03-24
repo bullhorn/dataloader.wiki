@@ -32,7 +32,7 @@ dataloader load C:/Projects/dataloader/data
 
 Using the "_load_" command you are able to insert new records and update existing records in the Bullhorn CRM. To load a csv file using DataLoader you will need to have the name of the supported entity you are loading at the beginning of the csv file name (eg Candidate.csv, ClientContactForDataLoader.csv). If the entity name is not specified at the beginning of the file name an unknown entity error will occur.
 
-Note: If you insert a new ClientCorporation, then the default ClientContact associated with that ClientCorporation will have its externalID set to: "defaultContact<parentExternalID>" where <parentExternalID> is the externalID that was just set for the parent ClientCorporation.
+Note: If you insert a new ClientCorporation, then the default ClientContact associated with that ClientCorporation will have its externalID set to: "defaultContact*parentExternalID*" where <parentExternalID> is the externalID that was just set for the parent ClientCorporation.
 
 ## Delete
 
