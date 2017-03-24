@@ -32,6 +32,8 @@ dataloader load C:/Projects/dataloader/data
 
 Using the "_load_" command you are able to insert new records and update existing records in the Bullhorn CRM. To load a csv file using DataLoader you will need to have the name of the supported entity you are loading at the beginning of the csv file name (eg Candidate.csv, ClientContactForDataLoader.csv). If the entity name is not specified at the beginning of the file name an unknown entity error will occur.
 
+Note: If you insert a new ClientCorporation, then the default ClientContact associated with that ClientCorporation will have its externalID set to: "defaultContact<parentExternalID>" where <parentExternalID> is the externalID that was just set for the parent ClientCorporation.
+
 ## Delete
 
 *dataloader delete path/to/<EntityName>.csv*
@@ -46,6 +48,8 @@ dataloader delete C:/Projects/dataloader/data/JobSubmission.csv
 
 The command is used to delete records from Bullhorn based on a file or directory with files.
 The records can be deleted either by specifying an external ID or the Bullhorn-assigned ID. See Load Insert vs Update above for more information on specifying the external ID or the Bullhorn-assigned ID.
+
+Note: If a JobSubmission is deleted (soft-delete), then DataLoader will also delete any JobSubmissionHistory records that exist for that JobSubmission as well (hard-delete).
 
 ## ConvertAttachments
 
