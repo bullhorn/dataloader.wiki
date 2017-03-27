@@ -9,14 +9,14 @@ var pdfFiles = mdFiles.map(function (mdFile) { return "wiki/" + mdFile.replace("
 markdownpdf().from(mdFiles).to(pdfFiles, function () {
     pdfFiles.forEach(function (pdfFile) { console.log("Converted", pdfFile) });
 
-    var zipFile = fs.createWriteStream('wiki.zip');
     var archive = archiver('zip');
+    var zipFile = fs.createWriteStream('wiki.zip');
+
+    archive.directory('wiki/');
+    archive.pipe(zipFile);
+    archive.finalize();
 
     zipFile.on('close', function () {
         console.log("Created wiki.zip file with:", archive.pointer() + ' total bytes');
     });
-
-    archive.pipe(zipFile);
-    archive.directory('wiki/');
-    archive.finalize();
 });
