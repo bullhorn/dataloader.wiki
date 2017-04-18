@@ -34,6 +34,15 @@ Using the "_load_" command you are able to insert new records and update existin
 
 Note: When loading ClientCorporations, if an `externalID` is set for a newly created ClientCorporation, then the `defaultContact` associated with that corporation will have it's externalID set to the same externalID, but prepended with the word: `defaultContact`.
 
+### Updating Custom Objects
+
+1. Update your properties file to add a custom object exist field to use when looking up your custom object to update, such as: `clientCorporationCustomObjectInstance3ExistField=id`
+(if you were working with the 3rd custom object instance for client corporations)
+3. Setup your `clientCorporationCustomObjectInstance3.csv` with 3 requirements:
+   a. An ExistField column matching the custom object exist field in your properties (ex: `id`)
+   b. A parent entity exist field column (ex: `clientCorporation.id`, or `clientCorporation.externalID`, or whatever your parent exist field is)
+   c. Any field column(s) on the custom object instance you are updating (ex: text1, text2)
+
 ## Delete
 
 *dataloader delete path/to/<EntityName>.csv*
