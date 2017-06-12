@@ -1,5 +1,8 @@
+#### Q: How do I set the `dateAdded` field to a date in the past?
+> A: Modifying the `dateAdded` field is a feature that will only work if the user that is attempting to set the `dateAdded` field has the Action Entitlement: `SI DataLoader Administration`. This was added as a safeguard to ensure that only the DataLoader System Integrator User Type has the ability to modify the `dateAdded` field, since it only makes sense on an initial data import. As of right now, this is the only admin feature that is hidden behind this flag.
+
 #### Q: How do I set the `address.countryName` field?
-> A: To set the `address.countryName` field in DataLoader, use the full name of the country. DataLoader will handle converting from the country name to the CRM internal `countryID`. To see the full list of acceptable values for the country name, use the rest call: `<RESTURL>/options/Country?count=300`.
+> A: To set the `address.countryName` field in DataLoader, use the full name of the country. DataLoader will handle converting from the country name to the CRM internal `address.countryID`. To see the full list of acceptable values for the country name, use the rest call: `<RESTURL>/options/Country?count=300`. You can also use the `address.countryID` field if you want to specify the Bullhorn Country ID for the country, which can be obtained through the rest call.
 
 #### Q: How do I reference Lookup-only Entities such as Skill, Category, BusinessSector, etc. that do not currently exist in the CRM?
 > A: [Reference only supporting entities](https://github.com/bullhorn/dataloader/wiki/Supported-Entities#reference-only) MUST exist in the system before they can be referenced. They are read-only via REST and are not able to be inserted/updated by DataLoader. These values must be populated via Bullhorn Admin.
