@@ -37,7 +37,7 @@ Note: When loading ClientCorporations, if an `externalID` is set for a newly cre
 ### Updating Custom Objects
 
 1. Update your properties file to add a custom object exist field to use when looking up your custom object to update, such as: `clientCorporationCustomObjectInstance3ExistField=id`
-(if you were working with the 3rd custom object instance for client corporations)
+(if you were working with the 3rd custom object instance for client corporations, and wanted to only update by the Bullhorn Internal ID)
 2. Setup your `clientCorporationCustomObjectInstance3.csv` with 3 requirements:
     1. An ExistField column matching the custom object exist field in your properties (ex: `id`)
     2. A parent entity exist field column (ex: `clientCorporation.id`, or `clientCorporation.externalID`, or whatever your parent exist field is)
