@@ -22,3 +22,7 @@
 # Add the current directory to the path to allow executing scripts without the './'
 export PATH=$PATH:.
 ```
+
+#### Q: I received the following exception: java.lang.NumberFormatException: For input string: "..."
+> A: This is most likely due to the attempt to parse integer values from a field in the CSV file that has multiple values, such as: `"1,2,3,4"`. Check your `dataloader.properties` file: `listDelimiter` property. This property should match whatever delimiter is used in your CSV file.
+
