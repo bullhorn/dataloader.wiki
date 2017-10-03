@@ -26,3 +26,9 @@ export PATH=$PATH:.
 #### Q: I received the following exception: `java.lang.NumberFormatException: For input string: "..."`
 > A: This is most likely due to the attempt to parse integer values from a field in the CSV file that has multiple values, such as: `"1,2,3,4"`. Check your `dataloader.properties` file: `listDelimiter` property. This property should match whatever delimiter is used in your CSV file.
 
+#### Q: Does DataLoader support Dual Byte characters?
+> A: Yes. Dual Byte characters such as 高 or š can be used with DataLoader. However the user database that is targeted by DataLoader has to have an International schema type which will be able handle Dual Byte characters.
+
+#### Q: Does DataLoader support UTF-8 encoding with BOM?
+> A: No. While DataLoader _does_ support UTF-8 encoding, encoding with a BOM is not necessary to get Dual Byte characters to work with DataLoader and will fail to run if the CSV file is encoded with BOM. 
+
