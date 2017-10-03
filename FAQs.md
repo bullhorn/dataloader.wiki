@@ -30,5 +30,5 @@ export PATH=$PATH:.
 > A: Yes. Dual Byte characters such as 高 or š can be used with DataLoader. However the user database that is targeted by DataLoader has to have an International schema type which will be able handle Dual Byte characters.
 
 #### Q: Does DataLoader support UTF-8 encoding with BOM?
-> A: No. While DataLoader _does_ support UTF-8 encoding, encoding with a BOM is not necessary to get Dual Byte characters to work with DataLoader and will fail to run if the CSV file is encoded with BOM. 
+> A: No. While DataLoader _does_ support UTF-8 encoding, use of a BOM is not necessary to get Dual Byte characters to work with DataLoader and will fail to run if the CSV file is UTF-8 encoded with BOM. 
 
