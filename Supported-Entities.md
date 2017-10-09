@@ -57,6 +57,7 @@ Entities in Bullhorn can be either hard deleted (removed from the database compl
 * Placement
 * PlacementCommission
 * Sendout
+* Custom Objects
 
 ### Soft Deletable Entities
 * Appointment
