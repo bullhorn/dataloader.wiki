@@ -1,4 +1,4 @@
-![DataLoader Logo](https://raw.githubusercontent.com/bullhorn/dataloader/master/dataloader.png)
+![DataLoader Logo](dataloader.png)
 
 ### Wiki Topics:
  * [Commands](/bullhorn/dataloader/wiki/Commands)
