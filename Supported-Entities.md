@@ -23,6 +23,7 @@ These secondary entities can be referenced from other entities, and can themselv
 * HousingComplex
 * JobSubmission
 * Note
+* PlacementChangeRequest
 * PlacementCommission
 * Sendout
 * Task
@@ -36,7 +37,6 @@ These secondary entities can be referenced from other entities, but they cannot 
 * CorporationDepartment
 * CorporateUser
 * Country
-* PlacementChangeRequest
 * Skill
 * Specialty
 * State
