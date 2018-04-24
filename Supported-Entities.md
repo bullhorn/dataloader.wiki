@@ -1,4 +1,4 @@
-Bullhorn's [Rest API Documentation](http://developer.bullhorn.com/sites/default/files/BullhornRESTAPI_0.pdf) lists all possible entities that may be accessed via REST.  Note that these entities may not all be turned on for your Bullhorn configuration. They break down into the following categories:
+Bullhorn's [Rest API Documentation](http://bullhorn.github.io/rest-api-docs/) lists all possible entities that may be accessed via REST.  Note that these entities may not all be turned on for your Bullhorn configuration. They break down into the following categories:
 
 ## Primary Entities
 These entities are at the top most level in the application, and each have their own list and search results.
