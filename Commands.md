@@ -43,6 +43,28 @@ Note: When loading ClientCorporations, if an `externalID` is set for a newly cre
     2. A parent entity exist field column (ex: `clientCorporation.id`, or `clientCorporation.externalID`, or whatever your parent exist field is)
     3. Any field column(s) on the custom object instance you are updating (ex: text1, text2)
 
+## Export
+
+*dataloader export path/to/<EntityName>.csv*
+
+For example:
+dataloader export C:/Projects/dataloader/data/JobSubmission.csv
+
+*dataloader export path/to/directory*
+
+For example:
+dataloader export C:/Projects/dataloader/data
+
+Export is a backup, or undo button for mass updating data. Saves the current state of existing records that will be updated by the Load command. Requires the same CSV input file or directory as load, and requires that duplicate checking using the `<EntityName>ExistField` property in the `dataloader.properties` file is enabled.  
+
+### Export as Backup before Load
+
+1. Enable duplicate checking using the `<EntityName>ExistField` property in the `dataloader.properties` file.
+2. Prior to performing a load, replace the command `load` with `export`, keeping the filename or directory argument the same. 
+3. The `results/export_<filename>_success.csv` file created will contain the current state of existing records for the given columns.
+4. Perform the load command on the original file, which will update the existing records found with new values for the given columns.
+5. Rollback changes by performing load on the `results/export_<filename>_success.csv` file, which will update the existing records found with the original values for the given columns.
+
 ## Delete
 
 *dataloader delete path/to/<EntityName>.csv*
