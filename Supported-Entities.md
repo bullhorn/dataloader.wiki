@@ -46,7 +46,7 @@ These entities must be configured in Bullhorn Admin in order to be available via
 * ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance10
 * JobOrderCustomObjectInstance1 ... JobOrderCustomObjectInstance10
 * OpportunityCustomObjectInstance1 ... OpportunityCustomObjectInstance10
-* PersonCustomObjectInstance1 ... OpportunityCustomObjectInstance10
+* PersonCustomObjectInstance1 ... PersonCustomObjectInstance10
 * PlacementCustomObjectInstance1 ... PlacementCustomObjectInstance10
 
 ## Deletable Entities
