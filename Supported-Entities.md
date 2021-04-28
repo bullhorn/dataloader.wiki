@@ -17,11 +17,16 @@ These entities reference or are referenced by Primary Entities. For example, a C
 These secondary entities can be referenced from other entities, and can themselves be added/updated using DataLoader. If they are referenced from other entity records and do not exist (using the `<EntityName>ExistField`), they will be created first, then referenced.
 * Appointment
 * AppointmentAttendee
+* BillingProfile
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
+* GeneralLedgerAccount
 * HousingComplex
+* InvoiceStatementMessageTemplate
+* InvoiceTerm
 * JobSubmission
+* Location
 * Note
 * PlacementChangeRequest
 * PlacementCommission
