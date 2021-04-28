@@ -59,23 +59,9 @@ Entities in Bullhorn can be either hard deleted (removed from the database compl
 
 ### Hard Deletable Entities
 * AppointmentAttendee
-* Placement
 * PlacementCommission
 * Sendout
 * Custom Objects
 
 ### Soft Deletable Entities
-* Appointment
-* Candidate
-* CandidateEducation
-* CandidateReference
-* CandidateWorkHistory
-* ClientContact
-* HousingComplex
-* JobOrder
-* JobSubmission
-* Lead
-* Note
-* Opportunity
-* Task
-* Tearsheet
+* All other entities except for ClientCorporation - they can only be archived
