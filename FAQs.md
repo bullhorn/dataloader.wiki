@@ -32,3 +32,5 @@ export PATH=$PATH:.
 #### Q: Does DataLoader support UTF-8 encoding with BOM?
 > A: No. While DataLoader _does_ support UTF-8 encoding, use of a BOM is not necessary to get Dual Byte characters to work with DataLoader and will fail to run if the CSV file is UTF-8 encoded with BOM. 
 
+#### Q: How do you clear out a Date field?
+> A: Right now there is no way to do this in the Data Loader. It has to do with the serialization in SDK-REST. Dates need to be null in the payload in order for them to be cleared out, and that's not possible in the SDK since nulls are always ignored - causes other issues if they are not. 
