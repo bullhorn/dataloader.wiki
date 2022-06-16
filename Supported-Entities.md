@@ -50,7 +50,7 @@ These secondary entities can be referenced from other entities, but they cannot 
 
 ## Custom Objects
 These entities must be configured in Bullhorn Admin in order to be available via REST. The names of the Custom Objects follows the pattern: `<EntityName>CustomObjectInstance<#>`. There are ten available Custom Objects for each supported entity. Here are the available entity names:
-* ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance10
+* ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance35
 * JobOrderCustomObjectInstance1 ... JobOrderCustomObjectInstance10
 * OpportunityCustomObjectInstance1 ... OpportunityCustomObjectInstance10
 * PersonCustomObjectInstance1 ... PersonCustomObjectInstance25
