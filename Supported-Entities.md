@@ -22,6 +22,8 @@ These secondary entities can be referenced from other entities, and can themselv
 * CandidateReference
 * CandidateWorkHistory
 * GeneralLedgerAccount
+* GeneralLedgerSegment1...GeneralLedgerSegment5
+* GeneralLedgerServiceCode
 * HousingComplex
 * InvoiceStatementMessageTemplate
 * InvoiceTerm
@@ -51,7 +53,7 @@ These entities must be configured in Bullhorn Admin in order to be available via
 * ClientCorporationCustomObjectInstance1 ... ClientCorporationCustomObjectInstance10
 * JobOrderCustomObjectInstance1 ... JobOrderCustomObjectInstance10
 * OpportunityCustomObjectInstance1 ... OpportunityCustomObjectInstance10
-* PersonCustomObjectInstance1 ... PersonCustomObjectInstance10
+* PersonCustomObjectInstance1 ... PersonCustomObjectInstance25
 * PlacementCustomObjectInstance1 ... PlacementCustomObjectInstance10
 
 ## Deletable Entities
