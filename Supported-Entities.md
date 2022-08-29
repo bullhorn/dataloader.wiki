@@ -2,13 +2,14 @@ Bullhorn's [Rest API Documentation](http://bullhorn.github.io/rest-api-docs/) li
 
 ## Primary Entities
 These entities are at the top most level in the application, and each have their own list and search results.
-* Candidate
-* ClientContact (a.k.a. Contact)
 * ClientCorporation (a.k.a. Company)
+* ClientContact (a.k.a. Contact)
+* Candidate
 * JobOrder (a.k.a. Job, JobPosting)
+* JobSubmission (a.k.a. Submission)
+* Placement
 * Lead
 * Opportunity
-* Placement
 
 ## Secondary Entities
 These entities reference or are referenced by Primary Entities. For example, a Candidate record can reference a Skill or Country code, or a Note can reference a Candidate.
@@ -21,18 +22,20 @@ These secondary entities can be referenced from other entities, and can themselv
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
+* FederalTaxForm
 * GeneralLedgerAccount
 * GeneralLedgerSegment1...GeneralLedgerSegment5
 * GeneralLedgerServiceCode
 * HousingComplex
 * InvoiceStatementMessageTemplate
 * InvoiceTerm
-* JobSubmission
+* LocalTaxForm
 * Location
 * Note
 * PlacementChangeRequest
 * PlacementCommission
 * Sendout
+* StateTaxForm
 * Task
 * Tearsheet
 
