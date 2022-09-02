@@ -22,6 +22,7 @@ These secondary entities can be referenced from other entities, and can themselv
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
+* CandidateTaxInfo (can be modified, but not created or deleted)
 * FederalTaxForm
 * GeneralLedgerAccount
 * GeneralLedgerSegment1...GeneralLedgerSegment5
