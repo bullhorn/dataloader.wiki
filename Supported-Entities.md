@@ -22,7 +22,7 @@ These secondary entities can be referenced from other entities, and can themselv
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
-* CandidateTaxInfo (can be modified, but not created or deleted)
+* CandidateTaxInfo (cannot be added or deleted - see [FAQ](https://github.com/bullhorn/dataloader/wiki/FAQs#q-why-cant-i-create-or-delete-a-candidatetaxinfo))
 * FederalTaxForm
 * GeneralLedgerAccount
 * GeneralLedgerSegment1...GeneralLedgerSegment5
