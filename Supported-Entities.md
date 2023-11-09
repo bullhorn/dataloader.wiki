@@ -39,6 +39,8 @@ These secondary entities can be referenced from other entities, and can themselv
 * StateTaxForm
 * Task
 * Tearsheet
+* WorkersCompensation
+* WorkersCompensationRate
 
 #### Reference-Only
 These secondary entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line, and they must exist in the system before being referenced from another entity record.
