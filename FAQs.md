@@ -37,3 +37,6 @@ export PATH=$PATH:.
 
 #### Q: Why can't I create or delete a CandidateTaxInfo?
 > A: CandidateTaxInfo is not a typical entity. It is like an extension of the Candidate entity and does not have it's own ID but rather reuses the ID of the Candidate. By using the same Candidate ID the CandidateTaxInfo can be updated for a Candidate, but cannot be created or deleted because this entity only references the fields on an existing Candidate.
+
+#### Q: Why do I need Private Label ID when creating a Workers Compensation Rate?
+> A: Due to limitations with access to Private Labels via the REST API you must supply the Private Label ID (instead of name) when creating a Workers Compensation Rate.
