@@ -19,6 +19,7 @@ These secondary entities can be referenced from other entities, and can themselv
 * Appointment
 * AppointmentAttendee
 * BillingProfile
+* Branch
 * CandidateEducation
 * CandidateReference
 * CandidateWorkHistory
