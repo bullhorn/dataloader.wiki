@@ -40,3 +40,16 @@ export PATH=$PATH:.
 
 #### Q: Why do I need Private Label ID when creating a Workers Compensation Rate?
 > A: Due to limitations with access to Private Labels via the REST API you must supply the Private Label ID (instead of name) when creating a Workers Compensation Rate.
+
+#### Q: How do I add a new Workers Compensation Rate to an existing Workers Compensation?
+> A: Workers Compensations and Workers Compensation Rates are separate CSV files. First load the WorkersCompensation with a name field, then load WorkersCompensationRate referencing the `compensation.name`.
+>
+> Example files:
+>
+> **WorkersCompensation.csv**<br>
+> name,state,code,description<br>
+> A123,MO,1234,WC Description
+>
+> **WorkersCompensationRate.csv**<br>
+> compensation.name,rate,startDate,endDate,privateLabel.id<br>
+> A123,3.06,1/1/2024 12:00,12/31/2024 12:00,123
