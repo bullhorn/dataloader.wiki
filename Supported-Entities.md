@@ -41,7 +41,7 @@ These secondary entities can be referenced from other entities, and can themselv
 * Task
 * Tearsheet
 * WorkersCompensation
-* WorkersCompensationRate
+* WorkersCompensationRate (must be added separately from WorkersCompensation - see [FAQ](https://github.com/bullhorn/dataloader/wiki/FAQs#q-how-do-i-add-a-new-workers-compensation-rate-to-an-existing-workers-compensation))
 
 #### Reference-Only
 These secondary entities can be referenced from other entities, but they cannot be created or modified directly using REST, which means that they cannot be given as the entity to be added/updated on the command line, and they must exist in the system before being referenced from another entity record.
