@@ -47,9 +47,27 @@ export PATH=$PATH:.
 > Example files:
 >
 > **WorkersCompensation.csv**<br>
-> name,state,code,description<br>
-> A123,MO,1234,WC Description
+> | name | state | code | description |
+> | ---- | ----- | ---- | ----------- |
+> | A123 |    MO | 1234 | WC Description |
 >
 > **WorkersCompensationRate.csv**<br>
-> compensation.name,rate,startDate,endDate,privateLabel.id<br>
-> A123,3.06,1/1/2024 12:00,12/31/2024 12:00,123
+> |compensation.name | rate | startDate | endDate | privateLabel.id |
+> | ---------------- | ---- | --------- | ------- | --------------- |
+> | A123 | 3.06 | 1/1/2024 12:00 | 12/31/2024 12:00 | 123 |
+
+#### Q: How do I add and update Locations and Location versions?
+> A: The location, like all other Effective-Dated entities (entities with an `effectiveDate` field on them) can have multiple versions, which become the active version on the version's effective date. This allows for changes such as the location of an office to change physical addresses over time. Data Loader supports the addition of new Locations and Location versions, but not the updating of existing Location Versions. 
+>
+> Example files:
+>
+> **Location-OriginalAddress.csv** - will create the Location entity
+> | externalID | title | description | address.address1 | effectiveDate |
+> | ---------- | ----- | ----------- | ---------------- | ------------- |
+> |   ext-123  |  HQ   | BOS Office  | 100 Summer St.   |  2017-01-01   |
+>
+> **Location-UpdatedAddress.csv** - will create a new version on the same Location entity
+> | externalID | title | description | address.address1 | effectiveDate |
+> | ---------- | ----- | ----------- | ---------------- | ------------- |
+> |   ext-123  |  HQ   | BOS Office  | 200 Winter St.   |  2037-12-31   |
+
